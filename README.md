@@ -142,10 +142,4 @@ Contributions are welcome.
 
 ---
 
-## 📄 License
-
-This project is currently not licensed. Add a license file before publishing it for public reuse.
-
----
-
 <p align="center">Built with Python and Streamlit</p>
